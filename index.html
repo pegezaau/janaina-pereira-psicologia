@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Janaína Pereira | Psicologia Clínica em Divinópolis</title>
+<meta name="description" content="Psicologia clínica e psicanálise em Divinópolis e online para o Brasil e o exterior. Adolescentes, adultos e idosos. CRP 04/45381.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF4EC; --creme2:#F3E9DB; --vinho:#5E1224; --vinho2:#7A1E33;
+  --terra:#B96A4B; --tinta:#33241F; --suave:#6E5A52; --linha:#E4D5C3; --branco:#FFFDF9;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+.wrap{max-width:1140px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit}
+.btn{display:inline-block;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;
+  padding:14px 28px;border-radius:999px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--vinho2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--vinho);border:2px solid var(--vinho)}
+.btn.ghost:hover{background:var(--vinho);color:#fff}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--terra)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,244,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.mono{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:var(--vinho);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem}
+.brand b{font-family:'Fraunces',serif;font-size:1.12rem;display:block;line-height:1.2;white-space:normal}
+.brand small{color:var(--suave);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:26px}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--vinho2)}
+nav .btn{padding:10px 22px}
+.menu-btn{display:none;background:none;border:2px solid var(--vinho);color:var(--vinho);border-radius:999px;
+  padding:8px 18px;font-weight:800;font-family:inherit;cursor:pointer}
+/* hero */
+.hero{padding:72px 0 64px;background:linear-gradient(160deg,var(--creme) 55%,var(--creme2))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.5rem);margin:14px 0 18px}
+.hero h1 em{color:var(--vinho2)}
+.hero p.lead{font-size:1.14rem;color:var(--suave);max-width:34rem}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.provas span{background:var(--branco);border:1px solid var(--linha);border-radius:999px;padding:7px 16px;font-size:.88rem;font-weight:700}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.quote-card{background:var(--vinho);color:#F7E9DC;border-radius:24px;padding:38px 34px;box-shadow:0 24px 48px rgba(94,18,36,.22)}
+.quote-card .q{font-family:'Fraunces',serif;font-size:1.7rem;font-style:italic;line-height:1.35}
+.quote-card p{margin-top:18px;color:#E8CDBD;font-size:.98rem}
+.quote-card .btn{background:#fff;color:var(--vinho);margin-top:24px}
+.quote-card .btn:hover{background:var(--creme2)}
+/* sections */
+section{padding:76px 0}
+.sec-head{max-width:44rem;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:12px 0 14px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:30px 28px}
+.card h3{font-size:1.28rem;margin-bottom:10px;color:var(--vinho)}
+.card p{color:var(--suave)}
+.areas{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.area-row{display:grid;grid-template-columns:72px 1fr 1.4fr;gap:24px;align-items:baseline;
+  padding:26px 0;border-bottom:1px solid var(--linha)}
+.area-row:last-of-type{border-bottom:none}
+.area-row .num{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--terra);font-weight:600}
+.area-row h3{font-size:1.4rem}
+.area-row p{color:var(--suave)}
+.areas .btn{margin-top:36px}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.arch{border-radius:220px 220px 24px 24px;overflow:hidden;border:6px solid var(--creme2);
+  box-shadow:0 24px 48px rgba(51,36,31,.16);max-width:420px;margin:0 auto;width:100%}
+.arch img{display:block;width:100%;height:auto}
+.sobre-txt h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:12px 0 16px}
+.sobre-txt p{color:var(--suave);margin-bottom:14px;font-size:1.05rem}
+.checks{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.checks li::before{content:"✓";color:#fff;background:var(--terra);width:24px;height:24px;flex:0 0 24px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+/* diferenciais */
+.dif{background:var(--vinho);color:#F7E9DC}
+.dif .eyebrow{color:#E0A98F}
+.dif .sec-head p{color:#E8CDBD}
+.dif .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.dif .card h3{color:#fff}
+.dif .card p{color:#E8CDBD}
+/* contato */
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.info-list{display:grid;gap:18px;margin-top:8px}
+.info-list div{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:20px 24px}
+.info-list b{display:block;color:var(--vinho);margin-bottom:4px}
+.info-list span{color:var(--suave)}
+.info-list a{font-weight:700;text-decoration:none}
+form{background:var(--branco);border:1px solid var(--linha);border-radius:24px;padding:34px 30px}
+form h3{font-size:1.45rem;margin-bottom:8px}
+form p{color:var(--suave);margin-bottom:22px}
+label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 16px;border:1.5px solid var(--linha);border-radius:12px;
+  font-family:inherit;font-size:1rem;background:var(--creme);margin-bottom:18px;color:var(--tinta)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--terra);border-color:transparent}
+form .btn{width:100%;border:none;cursor:pointer;font-size:1.02rem;font-family:inherit}
+footer{background:var(--tinta);color:#D9C6B8;padding:44px 0;text-align:center}
+footer b{font-family:'Fraunces',serif;color:#fff;font-size:1.15rem}
+footer p{margin-top:8px;font-size:.92rem}
+footer a{color:#E0A98F;text-decoration:none;font-weight:700}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;
+  background:#25D366;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:40px}
+  .cards{grid-template-columns:1fr}
+  .area-row{grid-template-columns:52px 1fr}
+  .area-row p{grid-column:2}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);
+    flex-direction:column;align-items:flex-start;padding:20px 24px 26px;gap:18px;border-bottom:1px solid var(--linha)}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .brand b{font-size:1rem}
+  section{padding:56px 0}
+  .hero{padding:48px 0 52px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#">
+      <span class="mono">JP</span>
+      <span><b>Dra. Janaína Pereira</b><small>Psicologia Clínica · Divinópolis</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="btn" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Psicologia Clínica e Psicanálise · Divinópolis/MG</p>
+      <h1>Um espaço para falar, ser escutado e <em>respeitado</em>.</h1>
+      <p class="lead">Sou a Dra. Janaína Pereira, psicóloga clínica e psicanalista. Acompanho adolescentes, adultos e idosos no cuidado com a saúde mental, com escuta atenta e sem julgamentos, no seu tempo e do seu jeito.</p>
+      <div class="provas">
+        <span>CRP 04/45381</span>
+        <span>Presencial em Divinópolis</span>
+        <span>Online no Brasil e no exterior</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <a class="btn ghost" href="#areas">Conhecer o atendimento</a>
+      </div>
+    </div>
+    <div class="quote-card">
+      <p class="q">“Cuidar da saúde mental também deve ser possível.”</p>
+      <p>Atendimento com escuta psicanalítica, presencial em Divinópolis e online para você onde estiver, no Brasil ou no exterior.</p>
+      <a class="btn" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Vi%20a%20sua%20p%C3%A1gina%20e%20quero%20saber%20como%20come%C3%A7ar." target="_blank" rel="noopener">Começar a conversa</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Você se reconhece aqui?</p>
+      <h2>Quando a palavra pede um lugar</h2>
+      <p>Às vezes o que pesa não é falta de força, é falta de um espaço onde você possa dizer, com calma, aquilo que vem guardando.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Ansiedade e angústia</h3>
+        <p>Preocupações que não dão trégua, aperto no peito e a sensação de estar sempre no limite. Na análise, você encontra palavras para o que hoje só aparece como sintoma.</p>
+      </div>
+      <div class="card">
+        <h3>Tristeza e luto</h3>
+        <p>Perdas, separações e fases em que a vida parece perder o sentido. Um acompanhamento respeitoso para atravessar esse tempo sem precisar fingir que está tudo bem.</p>
+      </div>
+      <div class="card">
+        <h3>Relações e escolhas</h3>
+        <p>Conflitos na família, no trabalho e nos relacionamentos, além de decisões que travam. Escutar a sua história ajuda você a se posicionar de outro modo diante dela.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Áreas de atuação</p>
+      <h2>Como posso acompanhar você</h2>
+      <p>Clínica psicanalítica para diferentes momentos da vida, sempre com ética, sigilo e respeito pelo seu ritmo.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">01</span>
+      <h3>Psicanálise e psicoterapia</h3>
+      <p>Processo terapêutico com escuta psicanalítica, para você elaborar o que se repete na sua vida e construir novas saídas.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">02</span>
+      <h3>Saúde mental</h3>
+      <p>Cuidado com ansiedade, tristeza, angústia e sofrimento emocional, com acolhimento e acompanhamento contínuo.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">03</span>
+      <h3>Adolescentes</h3>
+      <p>Um espaço de fala para o adolescente elaborar mudanças, conflitos e perguntas próprias dessa fase, com respeito à sua singularidade.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">04</span>
+      <h3>Adultos</h3>
+      <p>Acompanhamento para questões de trabalho, relações, escolhas e para aquilo que insiste em voltar, mesmo quando você já tentou de tudo.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">05</span>
+      <h3>Idosos</h3>
+      <p>Escuta cuidadosa para lutos, mudanças de rotina, solidão e para a história de uma vida inteira que merece ser contada.</p>
+    </div>
+    <div class="area-row">
+      <span class="num">06</span>
+      <h3>Presencial e online</h3>
+      <p>Atendimento presencial em Divinópolis/MG e online para todo o Brasil e também para quem mora no exterior.</p>
+    </div>
+    <a class="btn" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Quero%20saber%20se%20o%20seu%20atendimento%20%C3%A9%20para%20o%20meu%20caso." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="arch">
+      <img src="foto-janaina.svg" alt="Dra. Janaína Pereira, psicóloga clínica e psicanalista em Divinópolis" width="720" height="960">
+    </div>
+    <div class="sobre-txt">
+      <p class="eyebrow">Sobre a psicóloga</p>
+      <h2>Olá, sou a Dra. Janaína Pereira</h2>
+      <p>Psicóloga clínica e psicanalista, atendo em Divinópolis e online para o Brasil e o exterior. Meu trabalho nasce do encontro com a palavra: um espaço para falar, ser escutado e respeitado.</p>
+      <p>Acredito que cuidar da saúde mental também deve ser possível. Por isso, o primeiro passo é simples: você chama no WhatsApp, conta um pouco do que procura e combinamos o melhor formato para o seu momento.</p>
+      <ul class="checks">
+        <li>CRP 04/45381, psicóloga clínica e psicanalista</li>
+        <li>Adolescentes, adultos e idosos</li>
+        <li>Presencial em Divinópolis/MG, na Avenida 1º de Junho, 200</li>
+        <li>Online para todo o Brasil e para o exterior</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Gostaria%20de%20conhecer%20melhor%20o%20seu%20trabalho." target="_blank" rel="noopener">Falar com a Dra. Janaína</a>
+    </div>
+  </div>
+</section>
+
+<section class="dif">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Diferenciais</p>
+      <h2>Escuta, ética e acolhimento</h2>
+      <p>Um acompanhamento sério e humano, pensado para você se sentir seguro desde a primeira conversa.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Escuta psicanalítica</h3>
+        <p>Um olhar que vai além do sintoma e escuta a sua história, os seus desejos e o que se repete, sem pressa e sem receitas prontas.</p>
+      </div>
+      <div class="card">
+        <h3>Sigilo e respeito</h3>
+        <p>Tudo o que você traz para a sessão é protegido por sigilo profissional. Você fala no seu tempo, do seu jeito, sem julgamentos.</p>
+      </div>
+      <div class="card">
+        <h3>Perto de você</h3>
+        <p>Presencial em Divinópolis ou online de onde você estiver, inclusive fora do Brasil. O cuidado chega até você.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <p class="eyebrow">Contato</p>
+      <h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem);margin:12px 0 14px">Dê o primeiro passo</h2>
+      <p style="color:var(--suave);font-size:1.05rem;margin-bottom:26px">Chame no WhatsApp ou preencha o formulário ao lado. A sua mensagem chega organizada e a Dra. Janaína responde pessoalmente.</p>
+      <div class="info-list">
+        <div><b>WhatsApp</b><a href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F" target="_blank" rel="noopener">(37) 98816-6259</a></div>
+        <div><b>Presencial</b><span>Avenida 1º de Junho, 200, Divinópolis/MG</span></div>
+        <div><b>Online</b><span>Atendimento online para todo o Brasil e para o exterior</span></div>
+        <div><b>Instagram</b><a href="https://www.instagram.com/janainapereirapsic" target="_blank" rel="noopener">@janainapereirapsic</a></div>
+      </div>
+    </div>
+    <form id="contatoForm">
+      <h3>Enviar mensagem</h3>
+      <p>Preencha e envie. Você será levado ao WhatsApp com a mensagem pronta.</p>
+      <label for="nome">Seu nome</label>
+      <input id="nome" type="text" placeholder="Como você se chama?" required>
+      <label for="assunto">Assunto</label>
+      <select id="assunto">
+        <option>Quero começar a terapia</option>
+        <option>Ansiedade e angústia</option>
+        <option>Tristeza e luto</option>
+        <option>Atendimento para adolescente</option>
+        <option>Atendimento para idoso</option>
+        <option>Outro assunto</option>
+      </select>
+      <label for="formato">Formato preferido</label>
+      <select id="formato">
+        <option>Presencial em Divinópolis</option>
+        <option>Online</option>
+        <option>Ainda não sei</option>
+      </select>
+      <label for="mensagem">Mensagem (opcional)</label>
+      <textarea id="mensagem" rows="3" placeholder="Conte um pouco do que você procura"></textarea>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Dra. Janaína Pereira</b>
+    <p>Psicologia Clínica e Psicanálise · CRP 04/45381 · Divinópolis/MG e online</p>
+    <p><a href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F" target="_blank" rel="noopener">WhatsApp (37) 98816-6259</a> · <a href="https://www.instagram.com/janainapereirapsic" target="_blank" rel="noopener">@janainapereirapsic</a></p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5537988166259?text=Ol%C3%A1%2C%20Dra.%20Jana%C3%ADna%2C%20tudo%20bem%3F%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7L5 29l7.3-1.9c1.2.3 2.4.5 3.7.5 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.2 0-2.4-.2-3.5-.6l-.8-.3-2.6.7.7-2.5-.5-.8c-.8-1.2-1.2-2.6-1.2-4C8.1 11.4 11.6 8 16 8s7.9 3.4 7.9 7.3-3.5 9.5-7.9 9.5zm4.4-6.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.2.2-.3.2-.6.1-2.2-1.1-3.7-2-5.1-4.5-.4-.7.4-.6 1-2.1.1-.2 0-.4 0-.5l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
+});
+document.getElementById('contatoForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var formato=document.getElementById('formato').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dra. Janaína, tudo bem? Meu nome é '+nome+'. Assunto: '+assunto+'. Formato preferido: '+formato+'.';
+  if(mensagem){texto+=' Mensagem: '+mensagem;}
+  window.open('https://wa.me/5537988166259?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+</body>
+</html>
